@@ -45,62 +45,27 @@ const PORTFOLIO_DATA = {
   ],
   skillGroups: [
     {
-      category: "Programming",
+      category: "Programming Languages",
       items: [
-        {
-          name: "C++",
-          icon: `<svg viewBox="0 0 24 24" width="22" height="22"><path fill="#00599C" d="M12 2L2 7v10l10 5 10-5V7L12 2zm-1 14.5c-2.5 0-4.5-1.8-4.5-4.5s2-4.5 4.5-4.5c1.4 0 2.6.6 3.4 1.6l-1.5 1.2c-.4-.6-1.1-1-1.9-1-1.5 0-2.6 1.2-2.6 2.7s1.1 2.7 2.6 2.7c.8 0 1.5-.4 1.9-1l1.5 1.2c-.8 1-2 1.6-3.4 1.6zm7-3.5h-1v1h-1v-1h-1v-1h1v-1h1v1h1v1zm3 0h-1v1h-1v-1h-1v-1h1v-1h1v1h1v1z"/></svg>`
-        },
-        {
-          name: "Java",
-          icon: `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#5382A1" stroke-width="2"><path d="M18 8h1a4 4 0 0 1 0 8h-1M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>`
-        },
-        {
-          name: "JavaScript",
-          icon: `<svg viewBox="0 0 24 24" width="22" height="22"><rect width="24" height="24" rx="4" fill="#F7DF1E"/><text x="12" y="17" font-size="11" font-family="sans-serif" font-weight="bold" text-anchor="middle" fill="#000">JS</text></svg>`
-        }
+        { name: "C++" },
+        { name: "JavaScript" },
+        { name: "Java" }
       ]
     },
     {
-      category: "Frontend",
+      category: "Frontend Development",
       items: [
-        {
-          name: "HTML",
-          icon: `<svg viewBox="0 0 24 24" width="22" height="22"><path fill="#E34F26" d="M1.5 0h21l-1.9 21.5L12 24l-8.6-2.5L1.5 0z"/><path fill="#EF652A" d="M12 22l7.1-2 1.6-18H12v20z"/><path fill="#FFF" d="M12 9.6H7.9l-.3-3.2H12V3.6H4.8l.1 1.2.8 9.6H12V9.6zm0 7.4l-4.2-1.1-.3-3.1H4.6l.5 6.2L12 20.9v-3.9z"/></svg>`
-        },
-        {
-          name: "CSS",
-          icon: `<svg viewBox="0 0 24 24" width="22" height="22"><path fill="#1572B6" d="M1.5 0h21l-1.9 21.5L12 24l-8.6-2.5L1.5 0z"/><path fill="#33A9DC" d="M12 22l7.1-2 1.6-18H12v20z"/><path fill="#FFF" d="M12 9.6H8l-.2-2.4H12V4.8H5.2l.6 7.2H12V9.6zm0 7.4l-3.8-1-.2-2.6H5.5l.5 5.8 6 1.7v-3.9z"/></svg>`
-        },
-        {
-          name: "React",
-          icon: `<svg viewBox="0 0 24 24" width="22" height="22" fill="none"><circle cx="12" cy="12" r="2.5" fill="#61DAFB"/><ellipse cx="12" cy="12" rx="9" ry="3.5" stroke="#61DAFB" stroke-width="1.5" transform="rotate(30 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.5" stroke="#61DAFB" stroke-width="1.5" transform="rotate(90 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.5" stroke="#61DAFB" stroke-width="1.5" transform="rotate(150 12 12)"/></svg>`
-        }
+        { name: "HTML" },
+        { name: "CSS" },
+        { name: "React" }
       ]
     },
     {
-      category: "Core",
+      category: "Developer Tools",
       items: [
-        {
-          name: "Data Structures & Algorithms",
-          icon: `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="5" r="3"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="18" r="3"/><line x1="12" y1="8" x2="6" y2="15"/><line x1="12" y1="8" x2="18" y2="15"/></svg>`
-        },
-        {
-          name: "Object-Oriented Programming",
-          icon: `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="8.5" y="14" width="7" height="7" rx="1.5"/><path d="M6.5 10v2a2 2 0 0 0 2 2h7a2 2 0 0 0 2-2v-2"/><line x1="12" y1="14" x2="12" y2="12"/></svg>`
-        },
-        {
-          name: "DBMS",
-          icon: `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="6" rx="2"/><rect x="3" y="15" width="18" height="6" rx="2"/><line x1="7" y1="6" x2="7.01" y2="6"/><line x1="7" y1="18" x2="7.01" y2="18"/><line x1="12" y1="9" x2="12" y2="15"/></svg>`
-        },
-        {
-          name: "Operating Systems",
-          icon: `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/><polyline points="7 8 10 11 7 14"/><line x1="13" y1="14" x2="16" y2="14"/></svg>`
-        },
-        {
-          name: "Computer Networks",
-          icon: `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="2" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="16" y="16" width="6" height="6" rx="1"/><path d="M12 8v4M5 16v-4h14v4"/></svg>`
-        }
+        { name: "Git" },
+        { name: "GitHub" },
+        { name: "VS Code" }
       ]
     }
   ]
@@ -262,33 +227,61 @@ function renderAbout() {
   `;
 }
 
-/* Render Skills Section */
+/* Render Skills Section — Scroll-Controlled Rotating Typography Wheel */
 function renderSkills() {
+  const flatSkills = PORTFOLIO_DATA.skillGroups.flatMap(group =>
+    group.items.map(item => ({ name: item.name, category: group.category }))
+  );
+
   return `
-    <section id="skills" class="skills-section reveal">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-eyebrow">// Skills</span>
-          <h2 class="section-title">My Skills</h2>
-          <p class="section-subtitle">Core programming languages, web technologies, and computer science fundamentals.</p>
-        </div>
-        <div class="skills-card">
-          ${PORTFOLIO_DATA.skillGroups.map(group => `
-            <div class="skill-row">
-              <div class="skill-row-header">
-                <span class="skill-category-name">${group.category}</span>
-                <span class="skill-colon">:</span>
+    <section id="skills" class="skills-section">
+      <div class="skills-wheel-track" id="skills-wheel-track">
+        <div class="skills-wheel-stage">
+          <div class="container skills-wheel-layout">
+            <div class="skills-wheel-info">
+              <span class="section-eyebrow">// Skills</span>
+              <h2 class="section-title">Tech Stack</h2>
+              <div class="skills-wheel-meta">
+                <span class="skills-wheel-counter" id="skills-wheel-counter">01 / 0${flatSkills.length}</span>
+                <span class="skills-wheel-category" id="skills-wheel-category">${flatSkills[0].category}</span>
               </div>
-              <div class="skill-items-container">
-                ${group.items.map(item => `
-                  <div class="skill-item-badge">
-                    <div class="skill-item-icon">${item.icon}</div>
-                    <span class="skill-item-name">${item.name}</span>
+              <p class="skills-wheel-hint">Scroll to rotate through technologies</p>
+              <div class="skills-wheel-groups" aria-label="Skill categories">
+                ${PORTFOLIO_DATA.skillGroups.map(group => `
+                  <div class="skills-wheel-group">
+                    <span class="skills-wheel-group-label">${group.category}</span>
+                    <div class="skills-wheel-group-items">
+                      ${group.items.map(item => {
+                        const globalIdx = flatSkills.findIndex(s => s.name === item.name);
+                        return `<button type="button" class="skills-index-btn${globalIdx === 0 ? ' is-active' : ''}" data-skill-index="${globalIdx}">${item.name}</button>`;
+                      }).join('')}
+                    </div>
                   </div>
                 `).join('')}
               </div>
             </div>
-          `).join('')}
+            <div class="skills-wheel-viewport" aria-label="Rotating skills wheel">
+              <svg class="skills-wheel-arc" viewBox="0 0 360 520" fill="none" aria-hidden="true">
+                <defs>
+                  <linearGradient id="wheelFocusGrad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#FB923C" />
+                    <stop offset="100%" stop-color="#38BDF8" />
+                  </linearGradient>
+                </defs>
+                <path d="M 290 20 A 320 320 0 0 0 290 500" stroke="rgba(148, 163, 184, 0.14)" stroke-width="1" stroke-dasharray="3 5" />
+                <circle cx="56" cy="260" r="3" fill="url(#wheelFocusGrad)" />
+              </svg>
+              <ul class="skills-wheel-list" id="skills-wheel-list">
+                ${flatSkills.map((skill, idx) => `
+                  <li class="skills-wheel-item${idx === 0 ? ' is-active' : ''}" data-skill-index="${idx}" data-category="${skill.category}">
+                    <button type="button" class="skills-wheel-btn" data-skill-index="${idx}" aria-current="${idx === 0 ? 'true' : 'false'}">
+                      <span class="skills-wheel-text">${skill.name}</span>
+                    </button>
+                  </li>
+                `).join('')}
+              </ul>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -618,6 +611,136 @@ function attachEventListeners() {
     );
     revealEls.forEach(el => revealObserver.observe(el));
   }
+
+  // Scroll-controlled rotating typography wheel for Skills
+  initSkillsWheel();
+}
+
+function initSkillsWheel() {
+  const track = document.querySelector('#skills-wheel-track');
+  const list = document.querySelector('#skills-wheel-list');
+  const counterEl = document.querySelector('#skills-wheel-counter');
+  const categoryEl = document.querySelector('#skills-wheel-category');
+  if (!track || !list) return;
+
+  const items = Array.from(list.querySelectorAll('.skills-wheel-item'));
+  const indexBtns = Array.from(document.querySelectorAll('.skills-index-btn'));
+  const total = items.length;
+  if (!total) return;
+
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let targetIndex = 0;
+  let currentIndex = 0;
+  let rafId = null;
+
+  function applyWheelLayout(progressIndex) {
+    const isMobile = window.innerWidth <= 768;
+    const radius = isMobile ? 210 : 340;
+    const angleStep = isMobile ? 0.34 : 0.37;
+    const activeIdx = Math.max(0, Math.min(total - 1, Math.round(progressIndex)));
+
+    items.forEach((item, i) => {
+      const delta = i - progressIndex;
+      const angle = delta * angleStep;
+      const x = radius * (1 - Math.cos(angle));
+      const y = radius * Math.sin(angle);
+      const rotDeg = (angle * 180 / Math.PI) * 0.42;
+      const dist = Math.abs(delta);
+      const scale = Math.max(0.7, 1 - dist * 0.085);
+      const opacity = dist > 3.5 ? 0 : Math.max(0.14, 1 - dist * 0.27);
+
+      item.style.transform = `translate3d(${x.toFixed(1)}px, calc(-50% + ${y.toFixed(1)}px), 0) rotate(${rotDeg.toFixed(2)}deg) scale(${scale.toFixed(3)})`;
+      item.style.opacity = opacity.toFixed(3);
+      item.style.pointerEvents = opacity < 0.08 ? 'none' : 'auto';
+
+      const isActive = i === activeIdx;
+      item.classList.toggle('is-active', isActive);
+      const btn = item.querySelector('.skills-wheel-btn');
+      if (btn) btn.setAttribute('aria-current', String(isActive));
+    });
+
+    indexBtns.forEach((btn, i) => {
+      btn.classList.toggle('is-active', i === activeIdx);
+    });
+
+    if (counterEl) {
+      counterEl.textContent = `${String(activeIdx + 1).padStart(2, '0')} / ${String(total).padStart(2, '0')}`;
+    }
+    if (categoryEl) {
+      categoryEl.textContent = items[activeIdx].dataset.category || '';
+    }
+  }
+
+  function updateTargetFromScroll() {
+    const rect = track.getBoundingClientRect();
+    const scrollable = track.offsetHeight - window.innerHeight;
+    if (scrollable <= 0) {
+      targetIndex = 0;
+      return;
+    }
+    const raw = Math.max(0, Math.min(1, -rect.top / scrollable));
+    targetIndex = raw * (total - 1);
+  }
+
+  function tick() {
+    const diff = targetIndex - currentIndex;
+    if (Math.abs(diff) < 0.002) {
+      currentIndex = targetIndex;
+      applyWheelLayout(currentIndex);
+      rafId = null;
+      return;
+    }
+    currentIndex += diff * 0.16;
+    applyWheelLayout(currentIndex);
+    rafId = window.requestAnimationFrame(tick);
+  }
+
+  function scheduleRender() {
+    if (prefersReducedMotion) {
+      currentIndex = targetIndex;
+      applyWheelLayout(currentIndex);
+      return;
+    }
+    if (!rafId) {
+      rafId = window.requestAnimationFrame(tick);
+    }
+  }
+
+  if (!prefersReducedMotion) {
+    window.addEventListener('scroll', () => {
+      updateTargetFromScroll();
+      scheduleRender();
+    }, { passive: true });
+  }
+
+  window.addEventListener('resize', () => {
+    if (!prefersReducedMotion) updateTargetFromScroll();
+    applyWheelLayout(currentIndex);
+  }, { passive: true });
+
+  // Allow clicking any skill in the wheel or index to focus/scroll to it
+  document.querySelectorAll('[data-skill-index]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const idx = Number(btn.getAttribute('data-skill-index'));
+      if (Number.isNaN(idx)) return;
+      if (prefersReducedMotion) {
+        targetIndex = idx;
+        currentIndex = idx;
+        applyWheelLayout(idx);
+        return;
+      }
+      const scrollable = track.offsetHeight - window.innerHeight;
+      if (scrollable > 0) {
+        const trackTop = window.scrollY + track.getBoundingClientRect().top;
+        const targetScroll = trackTop + (idx / (total - 1)) * scrollable;
+        window.scrollTo({ top: targetScroll, behavior: 'smooth' });
+      }
+    });
+  });
+
+  if (!prefersReducedMotion) updateTargetFromScroll();
+  currentIndex = targetIndex;
+  applyWheelLayout(currentIndex);
 }
 
 /* Run App */
