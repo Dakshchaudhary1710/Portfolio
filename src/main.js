@@ -78,7 +78,7 @@ const PORTFOLIO_DATA = {
       category: "Full Stack",
       featured: true,
       description: "A student-focused placement preparation platform designed to help candidates prepare for interviews with structured study plans, DSA progress tracking, and mock practice questions.",
-      tags: ["React", "Django", "MySQL", "REST APIs"],
+      tags: ["React", "REST APIs"],
       image: loomisScreenshot,
       githubUrl: "https://github.com/Dakshchaudhary1710/loomis",
       liveUrl: "https://loomis-omega.vercel.app"
@@ -99,10 +99,6 @@ const PORTFOLIO_DATA = {
         {
           name: "JavaScript",
           icon: `<svg viewBox="0 0 24 24" width="22" height="22"><rect width="24" height="24" rx="4" fill="#F7DF1E"/><text x="12" y="17" font-size="11" font-family="sans-serif" font-weight="bold" text-anchor="middle" fill="#000">JS</text></svg>`
-        },
-        {
-          name: "Python",
-          icon: `<svg viewBox="0 0 24 24" width="22" height="22"><path fill="#3776AB" d="M11.9 2c-4.8 0-4.5 2.1-4.5 2.1v2.2h4.6v.7H5.6S2 6.5 2 11.3c0 4.8 3.1 4.6 3.1 4.6h1.8v-2.6s-.1-3.1 3.1-3.1h4.4s2.9.1 2.9-2.8V4.8S17.8 2 11.9 2zm-2.4 1.5c.5 0 .9.4.9.9s-.4.9-.9.9-.9-.4-.9-.9.4-.9.9-.9z"/><path fill="#FFD43B" d="M12.1 22c4.8 0 4.5-2.1 4.5-2.1v-2.2h-4.6v-.7h6.4s3.6.5 3.6-4.3c0-4.8-3.1-4.6-3.1-4.6h-1.8v2.6s.1 3.1-3.1 3.1h-4.4s-2.9-.1-2.9 2.8v2.6s-.4 2.8 5.4 2.8zm2.4-1.5c-.5 0-.9-.4-.9-.9s.4-.9.9-.9.9.4.9.9-.4.9-.9.9z"/></svg>`
         }
       ]
     },
@@ -120,23 +116,6 @@ const PORTFOLIO_DATA = {
         {
           name: "React",
           icon: `<svg viewBox="0 0 24 24" width="22" height="22" fill="none"><circle cx="12" cy="12" r="2.5" fill="#61DAFB"/><ellipse cx="12" cy="12" rx="9" ry="3.5" stroke="#61DAFB" stroke-width="1.5" transform="rotate(30 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.5" stroke="#61DAFB" stroke-width="1.5" transform="rotate(90 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.5" stroke="#61DAFB" stroke-width="1.5" transform="rotate(150 12 12)"/></svg>`
-        }
-      ]
-    },
-    {
-      category: "Backend & Database",
-      items: [
-        {
-          name: "Django",
-          icon: `<svg viewBox="0 0 24 24" width="22" height="22"><rect width="24" height="24" rx="4" fill="#092E20"/><text x="12" y="17" font-size="14" font-family="serif" font-weight="bold" text-anchor="middle" fill="#44B78B">d</text></svg>`
-        },
-        {
-          name: "MySQL",
-          icon: `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#00618A" stroke-width="2"><path d="M4 6c0-1.7 3.6-3 8-3s8 1.3 8 3v12c0 1.7-3.6 3-8 3s-8-1.3-8-3V6z"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/><text x="12" y="15" font-size="6" font-weight="bold" fill="#00618A" text-anchor="middle" stroke="none">SQL</text></svg>`
-        },
-        {
-          name: "SQL",
-          icon: `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>`
         }
       ]
     },
@@ -245,11 +224,8 @@ function renderHero() {
             <ul class="tech-strip-icons">
               <li class="tech-icon-item">React</li>
               <li class="tech-icon-item">JavaScript</li>
-              <li class="tech-icon-item">Python</li>
               <li class="tech-icon-item">C++</li>
               <li class="tech-icon-item">Java</li>
-              <li class="tech-icon-item">Django</li>
-              <li class="tech-icon-item">SQL</li>
             </ul>
           </div>
         </div>
@@ -283,20 +259,6 @@ function renderHero() {
               </div>
               <span class="tech-card-name">JavaScript</span>
             </div>
-            <!-- Python — large, left center -->
-            <div class="tech-card tech-card--lg float-c" style="top:36%;left:2%;">
-              <div class="tech-card-icon">
-                <svg viewBox="0 0 24 24" width="28" height="28"><path fill="#3776AB" d="M11.9 2c-4.8 0-4.5 2.1-4.5 2.1v2.2h4.6v.7H5.6S2 6.5 2 11.3c0 4.8 3.1 4.6 3.1 4.6h1.8v-2.6s-.1-3.1 3.1-3.1h4.4s2.9.1 2.9-2.8V4.8S17.8 2 11.9 2zm-2.4 1.5c.5 0 .9.4.9.9s-.4.9-.9.9-.9-.4-.9-.9.4-.9.9-.9z"/><path fill="#FFD43B" d="M12.1 22c4.8 0 4.5-2.1 4.5-2.1v-2.2h-4.6v-.7h6.4s3.6.5 3.6-4.3c0-4.8-3.1-4.6-3.1-4.6h-1.8v2.6s.1 3.1-3.1 3.1h-4.4s-2.9-.1-2.9 2.8v2.6s-.4 2.8 5.4 2.8zm2.4-1.5c-.5 0-.9-.4-.9-.9s.4-.9.9-.9.9.4.9.9-.4.9-.9.9z"/></svg>
-              </div>
-              <span class="tech-card-name">Python</span>
-            </div>
-            <!-- Django — medium, right lower -->
-            <div class="tech-card tech-card--md float-a" style="top:52%;right:6%;">
-              <div class="tech-card-icon">
-                <svg viewBox="0 0 24 24" width="22" height="22"><rect width="24" height="24" rx="4" fill="#092E20"/><text x="12" y="17" font-size="14" font-family="serif" font-weight="bold" text-anchor="middle" fill="#44B78B">d</text></svg>
-              </div>
-              <span class="tech-card-name">Django</span>
-            </div>
             <!-- C++ — small, top right -->
             <div class="tech-card tech-card--sm float-b" style="top:8%;right:10%;">
               <div class="tech-card-icon">
@@ -310,13 +272,6 @@ function renderHero() {
                 <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#5382A1" stroke-width="2"><path d="M18 8h1a4 4 0 0 1 0 8h-1M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
               </div>
               <span class="tech-card-name">Java</span>
-            </div>
-            <!-- SQL — small, bottom center -->
-            <div class="tech-card tech-card--sm float-a" style="bottom:6%;left:42%;">
-              <div class="tech-card-icon">
-                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
-              </div>
-              <span class="tech-card-name">SQL</span>
             </div>
           </div>
         </div>
