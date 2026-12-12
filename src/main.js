@@ -6,7 +6,7 @@ import loomisScreenshot from './assets/loomis-screenshot.png';
 const PORTFOLIO_DATA = {
   personal: {
     name: "Daksh Chaudhary",
-    role: "Full-Stack Developer",
+    role: "Frontend Developer",
     university: "Manipal University Jaipur",
     intro: "I am a B.Tech Computer Science & Engineering undergraduate at Manipal University Jaipur. I build practical software applications and explore full-stack development, artificial intelligence, and algorithms.",
     email: "chaudharydaksh1710@gmail.com",
@@ -110,26 +110,14 @@ function renderNavbar() {
   `;
 }
 
-/* Hero code window — built from PORTFOLIO_DATA so it never drifts from the rest of the site */
-function renderHeroCodeWindow() {
-  const p = PORTFOLIO_DATA.personal;
-  const key = (v) => `<span class="tok-key">${v}</span>`;
-  const str = (v) => `<span class="tok-str">"${v}"</span>`;
-  const com = (v) => `<span class="tok-com">${v}</span>`;
-  const kw = (v) => `<span class="tok-kw">${v}</span>`;
-
-  
-}
-
 /* Render Hero Section */
 function renderHero() {
   return `
     <section id="home" class="hero-section">
-      <div class="hero-bg-glow"></div>
-      <div class="container hero-grid">
+      <div class="container hero-container">
         <div class="hero-content">
-          <p class="hero-mono-label">Hi, my name is</p>
-          <h1 class="hero-title">${PORTFOLIO_DATA.personal.name}</h1>
+          <p class="hero-mono-label">HI, MY NAME IS</p>
+          <h1 class="hero-title">DAKSH<br>CHAUDHARY</h1>
           <p class="hero-subtitle">${PORTFOLIO_DATA.personal.role}</p>
           <div class="hero-tagline-box">
             <h2 class="hero-tagline">Ideas are better when they work.</h2>
@@ -149,52 +137,6 @@ function renderHero() {
               <li class="tech-icon-item">C++</li>
               <li class="tech-icon-item">Java</li>
             </ul>
-          </div>
-        </div>
-        <div class="hero-visual" aria-hidden="true">
-          <div class="tech-float-scene">
-            <!-- Light dot grid background -->
-            <svg class="tech-float-grid" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <pattern id="dotgrid" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
-                <circle cx="2" cy="2" r="1" fill="rgba(100,255,218,0.07)"/>
-              </pattern>
-              <rect width="400" height="400" fill="url(#dotgrid)"/>
-            </svg>
-            <!-- Connecting lines SVG -->
-            <svg class="tech-float-lines" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <line x1="200" y1="130" x2="310" y2="200" stroke="rgba(100,255,218,0.1)" stroke-width="1" stroke-dasharray="4 4"/>
-              <line x1="200" y1="130" x2="90" y2="210" stroke="rgba(100,255,218,0.1)" stroke-width="1" stroke-dasharray="4 4"/>
-              <line x1="200" y1="130" x2="200" y2="300" stroke="rgba(100,255,218,0.07)" stroke-width="1" stroke-dasharray="4 4"/>
-              <line x1="310" y1="200" x2="260" y2="310" stroke="rgba(100,255,218,0.07)" stroke-width="1" stroke-dasharray="4 4"/>
-            </svg>
-            <!-- React — large, top center -->
-            <div class="tech-card tech-card--lg float-a" style="top:4%;left:38%;">
-              <div class="tech-card-icon">
-                <svg viewBox="0 0 24 24" width="28" height="28" fill="none"><circle cx="12" cy="12" r="2.5" fill="#61DAFB"/><ellipse cx="12" cy="12" rx="9" ry="3.5" stroke="#61DAFB" stroke-width="1.5" transform="rotate(30 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.5" stroke="#61DAFB" stroke-width="1.5" transform="rotate(90 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.5" stroke="#61DAFB" stroke-width="1.5" transform="rotate(150 12 12)"/></svg>
-              </div>
-              <span class="tech-card-name">React</span>
-            </div>
-            <!-- JavaScript — medium, right upper -->
-            <div class="tech-card tech-card--md float-b" style="top:22%;right:4%;">
-              <div class="tech-card-icon">
-                <svg viewBox="0 0 24 24" width="22" height="22"><rect width="24" height="24" rx="4" fill="#F7DF1E"/><text x="12" y="17" font-size="11" font-family="sans-serif" font-weight="bold" text-anchor="middle" fill="#000">JS</text></svg>
-              </div>
-              <span class="tech-card-name">JavaScript</span>
-            </div>
-            <!-- C++ — small, top right -->
-            <div class="tech-card tech-card--sm float-b" style="top:8%;right:10%;">
-              <div class="tech-card-icon">
-                <svg viewBox="0 0 24 24" width="18" height="18"><path fill="#00599C" d="M12 2L2 7v10l10 5 10-5V7L12 2zm-1 14.5c-2.5 0-4.5-1.8-4.5-4.5s2-4.5 4.5-4.5c1.4 0 2.6.6 3.4 1.6l-1.5 1.2c-.4-.6-1.1-1-1.9-1-1.5 0-2.6 1.2-2.6 2.7s1.1 2.7 2.6 2.7c.8 0 1.5-.4 1.9-1l1.5 1.2c-.8 1-2 1.6-3.4 1.6zm7-3.5h-1v1h-1v-1h-1v-1h1v-1h1v1h1v1zm3 0h-1v1h-1v-1h-1v-1h1v-1h1v1h1v1z"/></svg>
-              </div>
-              <span class="tech-card-name">C++</span>
-            </div>
-            <!-- Java — small, bottom left -->
-            <div class="tech-card tech-card--sm float-c" style="bottom:14%;left:14%;">
-              <div class="tech-card-icon">
-                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#5382A1" stroke-width="2"><path d="M18 8h1a4 4 0 0 1 0 8h-1M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
-              </div>
-              <span class="tech-card-name">Java</span>
-            </div>
           </div>
         </div>
       </div>
@@ -262,14 +204,8 @@ function renderSkills() {
             </div>
             <div class="skills-wheel-viewport" aria-label="Rotating skills wheel">
               <svg class="skills-wheel-arc" viewBox="0 0 360 520" fill="none" aria-hidden="true">
-                <defs>
-                  <linearGradient id="wheelFocusGrad" x1="0" y1="0" x2="1" y2="1">
-                    <stop offset="0%" stop-color="#FB923C" />
-                    <stop offset="100%" stop-color="#38BDF8" />
-                  </linearGradient>
-                </defs>
-                <path d="M 290 20 A 320 320 0 0 0 290 500" stroke="rgba(148, 163, 184, 0.14)" stroke-width="1" stroke-dasharray="3 5" />
-                <circle cx="56" cy="260" r="3" fill="url(#wheelFocusGrad)" />
+                <path d="M 290 20 A 320 320 0 0 0 290 500" stroke="rgba(119, 116, 109, 0.28)" stroke-width="1" stroke-dasharray="3 5" />
+                <circle cx="56" cy="260" r="3.5" fill="#C4775A" />
               </svg>
               <ul class="skills-wheel-list" id="skills-wheel-list">
                 ${flatSkills.map((skill, idx) => `
@@ -455,7 +391,7 @@ function renderContact() {
       <!-- Wave transition -->
       <div class="wave-transition" aria-hidden="true">
         <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M0 60C240 100 480 20 720 60C960 100 1200 20 1440 60V120H0V60Z" fill="#111827"/>
+          <path d="M0 60C240 100 480 20 720 60C960 100 1200 20 1440 60V120H0V60Z" fill="#F5F1E8"/>
         </svg>
       </div>
     </section>
@@ -491,7 +427,7 @@ function renderFooter() {
       </div>
     </footer>
     <div class="toast-notification" id="toast-notification" role="status" aria-live="polite">
-      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#10B981" stroke-width="2" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#858B6B" stroke-width="2" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
       <span id="toast-message">Message sent successfully!</span>
     </div>
   `;
