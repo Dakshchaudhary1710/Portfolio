@@ -945,130 +945,6 @@ button, input, textarea {
   color: var(--color-accent);
 }
 
-/* ── 12. CERTIFICATIONS SECTION ──────────────────────────────────────── */
-.certifications-section {
-  padding: 6.5rem 0;
-  background-color: var(--bg-secondary);
-}
-
-.certifications-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1.2rem;
-  max-width: 920px;
-  margin: 0 auto;
-}
-
-.cert-card {
-  background-color: var(--bg-card);
-  border: 1px solid var(--color-border);
-  border-radius: 10px;
-  overflow: hidden;
-  transition: var(--transition-slow);
-  box-shadow: var(--shadow-sm);
-}
-
-.cert-card:hover {
-  border-color: rgba(100, 255, 218, 0.28);
-  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.42);
-  transform: translateY(-4px);
-}
-
-.cert-card-inner {
-  padding: 1.5rem;
-  display: flex;
-  flex-direction: column;
-  height: 100%;
-  gap: 0.9rem;
-}
-
-.cert-logo-row {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  min-height: 26px;
-}
-
-.cert-logo {
-  display: flex;
-  align-items: center;
-  opacity: 0.9;
-}
-
-.cert-date {
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
-  font-weight: 400;
-  color: var(--color-accent);
-  letter-spacing: 0.08em;
-  white-space: nowrap;
-}
-
-.cert-body {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  gap: 0.25rem;
-}
-
-.cert-title {
-  font-family: var(--font-sans);
-  font-size: 0.97rem;
-  font-weight: 600;
-  color: var(--color-text-primary);
-  line-height: 1.35;
-  letter-spacing: -0.01em;
-}
-
-.cert-subtitle-text {
-  font-size: 0.8rem;
-  color: var(--color-text-muted);
-  line-height: 1.4;
-}
-
-.cert-meta {
-  margin-top: 0.5rem;
-}
-
-.cert-issuer {
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  color: var(--color-text-muted);
-  text-transform: uppercase;
-  letter-spacing: 0.07em;
-}
-
-.cert-via {
-  font-family: var(--font-sans);
-  font-weight: 400;
-  text-transform: none;
-  letter-spacing: 0;
-  font-size: 0.72rem;
-  color: var(--color-text-muted);
-}
-
-.cert-footer {
-  border-top: 1px solid var(--color-border-light);
-  padding-top: 0.85rem;
-  margin-top: auto;
-}
-
-.cert-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
-  font-family: var(--font-mono);
-  font-size: 0.74rem;
-  font-weight: 400;
-  color: var(--color-text-secondary);
-  transition: var(--transition);
-  letter-spacing: 0.03em;
-}
-
-.cert-link:hover {
-  color: var(--color-accent);
-}
-
 /* ── 13. EDUCATION SECTION ───────────────────────────────────────────── */
 .education-section {
   padding: 6.5rem 0;
@@ -1477,10 +1353,6 @@ textarea.form-control {
     width: 100%;
   }
 
-  .certifications-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
   .footer-grid {
     flex-direction: column;
     align-items: flex-start;
@@ -1496,8 +1368,6 @@ textarea.form-control {
 
 @media (max-width: 540px) {
   .container { padding: 0 1.25rem; }
-
-  .certifications-grid { grid-template-columns: 1fr; }
 
   .hero-actions {
     flex-direction: column;
