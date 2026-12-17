@@ -79,9 +79,7 @@ function renderNavbar() {
   return `
     <nav class="navbar" aria-label="Primary">
       <div class="container navbar-container">
-        <a href="#home" class="brand-logo">
-          Daksh<span class="dot"></span>
-        </a>
+       
         <ul class="nav-links">
           <li><a href="#home" class="nav-link active">Home</a></li>
           <li><a href="#about" class="nav-link">About</a></li>
