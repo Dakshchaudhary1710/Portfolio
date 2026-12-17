@@ -156,7 +156,7 @@ function renderAbout() {
             <p class="about-text">
               I build software to understand how it works — from the interface down to the data layer. My focus is full-stack development and data structures &amp; algorithms, with C++ as my primary language for problem-solving. I work on projects that connect frontend, backend, and databases, and I explore where AI fits in without overreaching. I learn by building, not by collecting technologies.
             </p>
-            <p class="about-philosophy">Ideas are better when they work.</p>
+
           </div>
           <div class="about-right">
             <img src="${aboutVisualSvg}" alt="Software engineering workspace — full-stack development, DSA, and system architecture" loading="lazy" />
