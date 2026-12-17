@@ -204,8 +204,8 @@ function renderSkills() {
             </div>
             <div class="skills-wheel-viewport" aria-label="Rotating skills wheel">
               <svg class="skills-wheel-arc" viewBox="0 0 360 520" fill="none" aria-hidden="true">
-                <path d="M 290 20 A 320 320 0 0 0 290 500" stroke="rgba(119, 116, 109, 0.28)" stroke-width="1" stroke-dasharray="3 5" />
-                <circle cx="56" cy="260" r="3.5" fill="#C4775A" />
+                <path d="M 290 20 A 320 320 0 0 0 290 500" stroke="rgba(161, 161, 170, 0.25)" stroke-width="1" stroke-dasharray="3 5" />
+                <circle cx="56" cy="260" r="3.5" fill="var(--color-accent)" />
               </svg>
               <ul class="skills-wheel-list" id="skills-wheel-list">
                 ${flatSkills.map((skill, idx) => `
@@ -391,7 +391,7 @@ function renderContact() {
       <!-- Wave transition -->
       <div class="wave-transition" aria-hidden="true">
         <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M0 60C240 100 480 20 720 60C960 100 1200 20 1440 60V120H0V60Z" fill="#F5F1E8"/>
+          <path d="M0 60C240 100 480 20 720 60C960 100 1200 20 1440 60V120H0V60Z" fill="var(--bg-primary)"/>
         </svg>
       </div>
     </section>
@@ -427,7 +427,7 @@ function renderFooter() {
       </div>
     </footer>
     <div class="toast-notification" id="toast-notification" role="status" aria-live="polite">
-      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#858B6B" stroke-width="2" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--color-accent)" stroke-width="2" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
       <span id="toast-message">Message sent successfully!</span>
     </div>
   `;

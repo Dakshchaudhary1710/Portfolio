@@ -1,46 +1,52 @@
 /* ==========================================================================
-   DEVELOPER PORTFOLIO — WARM EDITORIAL CREAM DESIGN SYSTEM
-   Palette: #F5F1E8 primary · #EDE7DA secondary · #24231F charcoal · #C4775A terracotta · #858B6B olive
+   DEVELOPER PORTFOLIO — MODERN DARK DESIGN SYSTEM
+   Palette: #101114 primary · #15171C secondary · #191B20 surface · #2A2D35 border
+            #F1F1F1 text · #A1A1AA muted · #60A5FA electric blue · #A78BFA soft violet
    ========================================================================== */
 
 /* ── 1. DESIGN TOKENS ─────────────────────────────────────────────────── */
 :root {
+  color-scheme: dark;
+
   /* Backgrounds */
-  --bg-primary:    #F5F1E8;
-  --bg-secondary:  #EDE7DA;
-  --bg-card:       #FAF8F2;
-  --bg-card-hover: #F2ECE0;
-  --bg-surface:    #FAF8F2;
+  --bg-primary:    #101114;
+  --bg-secondary:  #15171C;
+  --bg-card:       #191B20;
+  --bg-card-hover: #1F222A;
+  --bg-surface:    #191B20;
 
   /* Borders */
-  --color-border:       #D9D1C3;
-  --color-border-light: rgba(217, 209, 195, 0.7);
-  --color-border-hover: rgba(196, 119, 90, 0.45);
+  --color-border:        #2A2D35;
+  --color-border-light:  rgba(42, 45, 53, 0.72);
+  --color-border-strong: #3A3E4A;
+  --color-border-hover:  rgba(96, 165, 250, 0.45);
 
   /* Text */
-  --color-text-primary:   #24231F;
-  --color-text-secondary: #77746D;
-  --color-text-muted:     #77746D;
+  --color-text-primary:   #F1F1F1;
+  --color-text-secondary: #A1A1AA;
+  --color-text-muted:     #A1A1AA;
 
-  /* Accent — Muted Terracotta & Soft Olive */
-  --color-accent:       #C4775A;
-  --color-accent-dim:   rgba(196, 119, 90, 0.08);
-  --color-accent-mid:   rgba(196, 119, 90, 0.16);
-  --color-accent-hover: #AE6246;
+  /* Primary Accent — Sophisticated Electric Blue */
+  --color-accent:       #60A5FA;
+  --color-accent-solid: #2F6FED;
+  --color-accent-dim:   rgba(96, 165, 250, 0.10);
+  --color-accent-mid:   rgba(96, 165, 250, 0.18);
+  --color-accent-hover: #3B82F6;
 
-  /* Secondary Accent — Soft Olive */
-  --color-olive:     #858B6B;
-  --color-olive-dim: rgba(133, 139, 107, 0.1);
+  /* Secondary Accent — Soft Violet */
+  --color-accent-secondary:        #A78BFA;
+  --color-accent-secondary-dim:    rgba(167, 139, 250, 0.10);
+  --color-accent-secondary-border: rgba(167, 139, 250, 0.28);
 
   /* Typography */
   --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   --font-mono: 'Fira Code', 'Fira Mono', 'Courier New', monospace;
 
   /* Shadows */
-  --shadow-sm:   0 2px 8px  rgba(36, 35, 31, 0.04);
-  --shadow-md:   0 8px 28px rgba(36, 35, 31, 0.07);
-  --shadow-lg:   0 18px 48px rgba(36, 35, 31, 0.09);
-  --shadow-card: 0 4px 20px rgba(36, 35, 31, 0.05);
+  --shadow-sm:   0 2px 10px rgba(0, 0, 0, 0.30);
+  --shadow-md:   0 10px 30px rgba(0, 0, 0, 0.42);
+  --shadow-lg:   0 20px 50px rgba(0, 0, 0, 0.56);
+  --shadow-card: 0 6px 24px rgba(0, 0, 0, 0.34);
 
   /* Layout */
   --max-width:     1280px;
@@ -207,7 +213,7 @@ button, input, textarea {
   left: 0;
   right: 0;
   height: var(--header-height);
-  background-color: rgba(245, 241, 232, 0.88);
+  background-color: rgba(16, 17, 20, 0.82);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--color-border);
@@ -293,7 +299,7 @@ button, input, textarea {
   font-size: 0.82rem;
   font-weight: 500;
   letter-spacing: 0.02em;
-  border: 1px solid var(--color-text-primary);
+  border: 1px solid var(--color-border-strong);
   cursor: pointer;
   transition: var(--transition);
   margin-left: 0.75rem;
@@ -358,23 +364,23 @@ button, input, textarea {
   justify-content: center;
   gap: 0.55rem;
   padding: 0.9rem 1.9rem;
-  background-color: var(--color-text-primary);
-  color: var(--bg-primary);
+  background-color: var(--color-accent-solid);
+  color: #FFFFFF;
   border-radius: 2px;
   font-family: var(--font-sans);
   font-size: 0.88rem;
   font-weight: 500;
-  border: 1px solid var(--color-text-primary);
+  border: 1px solid var(--color-accent-solid);
   cursor: pointer;
   transition: var(--transition);
   letter-spacing: 0.02em;
 }
 
 .btn-primary:hover {
-  background-color: #36342E;
-  border-color: #36342E;
+  background-color: var(--color-accent-hover);
+  border-color: var(--color-accent-hover);
   transform: translateY(-2px);
-  box-shadow: var(--shadow-sm);
+  box-shadow: 0 8px 24px rgba(59, 130, 246, 0.24);
 }
 
 .btn-secondary {
@@ -389,7 +395,7 @@ button, input, textarea {
   font-family: var(--font-sans);
   font-size: 0.88rem;
   font-weight: 500;
-  border: 1px solid var(--color-text-primary);
+  border: 1px solid var(--color-border-strong);
   cursor: pointer;
   transition: var(--transition);
   letter-spacing: 0.02em;
@@ -407,9 +413,9 @@ button, input, textarea {
   align-items: center;
   gap: 0.4rem;
   padding: 0.28rem 0.72rem;
-  background-color: var(--color-olive-dim);
-  color: var(--color-olive);
-  border: 1px solid rgba(133, 139, 107, 0.28);
+  background-color: var(--color-accent-secondary-dim);
+  color: var(--color-accent-secondary);
+  border: 1px solid var(--color-accent-secondary-border);
   border-radius: 2px;
   font-family: var(--font-mono);
   font-size: 0.73rem;
@@ -556,6 +562,8 @@ button, input, textarea {
 .about-section {
   padding: 6.5rem 0;
   background-color: var(--bg-secondary);
+  border-top: 1px solid var(--color-border-light);
+  border-bottom: 1px solid var(--color-border-light);
 }
 
 .about-grid {
@@ -721,7 +729,8 @@ button, input, textarea {
 
 .skills-index-btn:hover {
   color: var(--color-text-primary);
-  border-color: var(--color-text-primary);
+  border-color: var(--color-border-hover);
+  background-color: var(--bg-card-hover);
 }
 
 .skills-index-btn.is-active {
@@ -850,6 +859,8 @@ button, input, textarea {
 .projects-section {
   padding: 6.5rem 0;
   background-color: var(--bg-secondary);
+  border-top: 1px solid var(--color-border-light);
+  border-bottom: 1px solid var(--color-border-light);
 }
 
 .projects-featured-container {
@@ -893,12 +904,15 @@ button, input, textarea {
   height: auto;
   object-fit: contain;
   border-radius: 4px;
+  border: 1px solid var(--color-border);
   box-shadow: var(--shadow-sm);
+  filter: brightness(0.95);
   transition: var(--transition-slow);
 }
 
 .project-card:hover .project-image-box img {
   transform: scale(1.03);
+  filter: brightness(1);
 }
 
 .project-content {
@@ -915,7 +929,7 @@ button, input, textarea {
   padding: 0.28rem 0.72rem;
   background-color: var(--color-accent-dim);
   color: var(--color-accent);
-  border: 1px solid rgba(196, 119, 90, 0.28);
+  border: 1px solid rgba(96, 165, 250, 0.28);
   border-radius: 2px;
   font-family: var(--font-mono);
   font-size: 0.7rem;
@@ -1036,12 +1050,12 @@ button, input, textarea {
   width: 48px;
   height: 48px;
   border-radius: 4px;
-  background-color: var(--color-olive-dim);
-  border: 1px solid rgba(133, 139, 107, 0.28);
+  background-color: var(--color-accent-secondary-dim);
+  border: 1px solid var(--color-accent-secondary-border);
   display: flex;
   align-items: center;
   justify-content: center;
-  color: var(--color-olive);
+  color: var(--color-accent-secondary);
   flex-shrink: 0;
 }
 
@@ -1080,7 +1094,7 @@ button, input, textarea {
   height: 56px;
   border-radius: 50%;
   background-color: var(--color-accent-dim);
-  border: 1px solid rgba(196, 119, 90, 0.28);
+  border: 1px solid rgba(96, 165, 250, 0.28);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1109,6 +1123,7 @@ button, input, textarea {
 .contact-section {
   padding: 6.5rem 0 0;
   background-color: var(--bg-secondary);
+  border-top: 1px solid var(--color-border-light);
   position: relative;
 }
 
@@ -1205,7 +1220,7 @@ button, input, textarea {
 .form-control:focus {
   outline: none;
   border-color: var(--color-accent);
-  background-color: var(--bg-surface);
+  background-color: #13151A;
   box-shadow: 0 0 0 3px var(--color-accent-dim);
 }
 
@@ -1308,7 +1323,7 @@ textarea.form-control {
   color: var(--color-text-primary);
   padding: 0.95rem 1.4rem;
   border-radius: 2px;
-  border: 1px solid var(--color-olive);
+  border: 1px solid var(--color-accent);
   box-shadow: var(--shadow-md);
   font-family: var(--font-mono);
   font-size: 0.78rem;
@@ -1412,7 +1427,7 @@ textarea.form-control {
 
 /* ── 19. NAVBAR SCROLLED STATE ──────────────────────────────────────── */
 .navbar.scrolled {
-  background-color: rgba(245, 241, 232, 0.96);
+  background-color: rgba(16, 17, 20, 0.95);
   box-shadow: var(--shadow-sm);
   border-bottom-color: var(--color-border);
 }
