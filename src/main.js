@@ -117,9 +117,7 @@ function renderHero() {
           <p class="hero-mono-label">HI, MY NAME IS</p>
           <h1 class="hero-title">DAKSH<br>CHAUDHARY</h1>
           <p class="hero-subtitle">${PORTFOLIO_DATA.personal.role}</p>
-          <div class="hero-tagline-box">
-            <h2 class="hero-tagline">Ideas are better when they work.</h2>
-          </div>
+          
           <div class="hero-actions">
             <a href="#projects" class="btn-primary">
               View Projects
