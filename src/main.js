@@ -60,7 +60,23 @@ const PORTFOLIO_DATA = {
         { name: "React" }
       ]
     },
-    
+    {
+      category:"Backend",
+      items:[
+        { name:"node.js"},
+        {name: "express.js"}
+      ]
+
+    },
+    {
+      category:"Database",
+      items:[
+        { name:"MongoDB"},
+        {name: "MySQL"}
+      ]
+
+    },
+
     {
       category: "Developer Tools",
       items: [
