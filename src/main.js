@@ -63,8 +63,8 @@ const PORTFOLIO_DATA = {
     {
       category:"Backend",
       items:[
-        { name:"node.js"},
-        {name: "express.js"}
+        { name:"Node.js"},
+        {name: "Express.js"}
       ]
 
     },
