@@ -6,7 +6,7 @@ import loomisScreenshot from './assets/loomis-screenshot.png';
 const PORTFOLIO_DATA = {
   personal: {
     name: "Daksh Chaudhary",
-    role: "Frontend Developer",
+    role: "Full Stack Developer",
     university: "Manipal University Jaipur",
     intro: "I am a B.Tech Computer Science & Engineering undergraduate at Manipal University Jaipur. I build practical software applications and explore full-stack development, artificial intelligence, and algorithms.",
     email: "chaudharydaksh1710@gmail.com",
@@ -60,6 +60,7 @@ const PORTFOLIO_DATA = {
         { name: "React" }
       ]
     },
+    
     {
       category: "Developer Tools",
       items: [
