@@ -125,15 +125,7 @@ function renderHero() {
             </a>
             <a href="#contact" class="btn-secondary">Get in touch</a>
           </div>
-          <div class="hero-tech-strip">
-            <p class="tech-strip-label">Core Technologies</p>
-            <ul class="tech-strip-icons">
-              <li class="tech-icon-item">React</li>
-              <li class="tech-icon-item">JavaScript</li>
-              <li class="tech-icon-item">C++</li>
-              <li class="tech-icon-item">Java</li>
-            </ul>
-          </div>
+         
         </div>
       </div>
     </section>
