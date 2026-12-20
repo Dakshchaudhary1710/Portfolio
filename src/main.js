@@ -236,7 +236,6 @@ function renderProjects() {
     <section id="projects" class="projects-section reveal">
       <div class="container">
         <div class="section-header">
-          <span class="section-eyebrow">// Projects</span>
           <h2 class="section-title">Featured Project</h2>
           <p class="section-subtitle">A practical software project designed and built for real-world placement preparation.</p>
         </div>
