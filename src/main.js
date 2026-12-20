@@ -186,7 +186,7 @@ function renderSkills() {
         <div class="skills-wheel-stage">
           <div class="container skills-wheel-layout">
             <div class="skills-wheel-info">
-              <span class="section-eyebrow">// Skills</span>
+
               <h2 class="section-title">Tech Stack</h2>
               <div class="skills-wheel-meta">
                 <span class="skills-wheel-counter" id="skills-wheel-counter">01 / 0${flatSkills.length}</span>
