@@ -155,7 +155,7 @@ function renderAbout() {
     <section id="about" class="about-section reveal">
       <div class="container">
         <div class="section-header about-section-header">
-          <span class="section-eyebrow">// About</span>
+
           <h2 class="section-title">About Me</h2>
         </div>
         <div class="about-grid">
@@ -280,7 +280,7 @@ function renderEducation() {
     <section id="education" class="education-section reveal">
       <div class="container">
         <div class="section-header">
-          <span class="section-eyebrow">// Education</span>
+
           <h2 class="section-title">Education</h2>
           <p class="section-subtitle">Academic program and university background.</p>
         </div>
