@@ -49,7 +49,8 @@ const PORTFOLIO_DATA = {
       items: [
         { name: "C++" },
         { name: "JavaScript" },
-        {name: "TypeScript"}
+        {name: "TypeScript"},
+        {name : "Python"}
 
       ]
     },
