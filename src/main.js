@@ -374,11 +374,11 @@ function renderContact() {
               <form id="contact-form">
                 <div class="form-group">
                   <label class="form-label" for="contact-name">Your Name</label>
-                  <input type="text" id="contact-name" class="form-control" placeholder="e.g. Alex Smith" required />
+                  <input type="text" id="contact-name" class="form-control" placeholder="e.g. John Doe" required />
                 </div>
                 <div class="form-group">
                   <label class="form-label" for="contact-email">Your Email</label>
-                  <input type="email" id="contact-email" class="form-control" placeholder="alex@example.com" required />
+                  <input type="email" id="contact-email" class="form-control" placeholder="john@example.com" required />
                 </div>
                 <div class="form-group">
                   <label class="form-label" for="contact-message">Message</label>
