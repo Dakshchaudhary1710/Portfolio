@@ -343,7 +343,7 @@ function renderContact() {
       <div class="container">
         <div class="contact-grid">
           <div class="contact-left">
-            <span class="section-eyebrow">// Contact</span>
+            <span class="section-eyebrow"></span>
             <h2 class="section-title">Let's Connect</h2>
             <p class="section-subtitle">
               Feel free to reach out regarding software projects, academic discussions, or tech collaborations.
