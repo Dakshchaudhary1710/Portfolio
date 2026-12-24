@@ -1,5 +1,5 @@
 import './style.css';
-import aboutVisualSvg from './assets/about-visual.svg';
+import aboutPortrait from './assets/about-portrait.jpg';
 import loomisScreenshot from './assets/loomis-screenshot.png';
 
 /* Centralized Official Brand Colors for Tech Stack (vibrant dark-theme tuned) */
@@ -216,7 +216,7 @@ function renderAbout() {
 
           </div>
           <div class="about-right">
-            <img src="${aboutVisualSvg}" alt="Software engineering workspace — full-stack development, DSA, and system architecture" loading="lazy" />
+            <img src="${aboutPortrait}" alt="Portrait of Daksh Chaudhary" loading="lazy" />
           </div>
         </div>
       </div>
