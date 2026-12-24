@@ -2,22 +2,26 @@ import './style.css';
 import aboutVisualSvg from './assets/about-visual.svg';
 import loomisScreenshot from './assets/loomis-screenshot.png';
 
-/* Centralized Official Brand Colors for Tech Stack */
+/* Centralized Official Brand Colors for Tech Stack (vibrant dark-theme tuned) */
 const TECH_BRAND_COLORS = {
-  "C++": "#00599C",
-  "JavaScript": "#F7DF1E",
-  "TypeScript": "#3178C6",
-  "Python": "#3776AB",
-  "HTML": "#E34F26",
-  "CSS": "#1572B6",
-  "React": "#61DAFB",
-  "Node.js": "#339933",
-  "Express.js": "#FFFFFF",
-  "MongoDB": "#47A248",
-  "MySQL": "#4479A1",
-  "Git": "#F05032",
-  "GitHub": "#FFFFFF",
-  "VS Code": "#007ACC"
+  "C++": "#3B9EFF",
+  "JavaScript": "#FFE629",
+  "TypeScript": "#4D9FFF",
+  "Python": "#4DA3FF",
+  "HTML": "#FF6B3D",
+  "CSS": "#38A3F1",
+  "React": "#5CEBFF",
+  "Node.js": "#52CC52",
+  "Express.js": "#F5F7FA",
+  "MongoDB": "#5ED65E",
+  "MySQL": "#5EAEE8",
+  "Git": "#FF6647",
+  "GitHub": "#F5F7FA",
+  "VS Code": "#2AA8FF"
+};
+
+const TECH_SECONDARY_COLORS = {
+  "Python": "#FFD84D"
 };
 
 function hexToRgb(hex) {
@@ -31,7 +35,19 @@ function hexToRgb(hex) {
 
 function getTechStyleAttr(name) {
   const color = TECH_BRAND_COLORS[name] || '#FFFFFF';
-  return `--tech-color: ${color}; --tech-rgb: ${hexToRgb(color)};`;
+  const secondary = TECH_SECONDARY_COLORS[name];
+  const base = `--tech-color: ${color}; --tech-rgb: ${hexToRgb(color)};`;
+  if (secondary) {
+    return `${base} --tech-color-secondary: ${secondary}; --tech-rgb-secondary: ${hexToRgb(secondary)};`;
+  }
+  return base;
+}
+
+function formatTechLabel(name) {
+  if (name === 'Python') {
+    return `<span class="tech-py">Py</span><span class="tech-thon">thon</span>`;
+  }
+  return name;
 }
 
 /* Data Store */
@@ -238,7 +254,7 @@ function renderSkills() {
                     <div class="skills-wheel-group-items">
                       ${group.items.map(item => {
                         const globalIdx = flatSkills.findIndex(s => s.name === item.name);
-                        return `<button type="button" class="skills-index-btn${globalIdx === 0 ? ' is-active' : ''}" data-skill-index="${globalIdx}" style="${getTechStyleAttr(item.name)}">${item.name}</button>`;
+                        return `<button type="button" class="skills-index-btn${globalIdx === 0 ? ' is-active' : ''}" data-skill-index="${globalIdx}" style="${getTechStyleAttr(item.name)}">${formatTechLabel(item.name)}</button>`;
                       }).join('')}
                     </div>
                   </div>
@@ -254,7 +270,7 @@ function renderSkills() {
                 ${flatSkills.map((skill, idx) => `
                   <li class="skills-wheel-item${idx === 0 ? ' is-active' : ''}" data-skill-index="${idx}" data-category="${skill.category}" style="${getTechStyleAttr(skill.name)}">
                     <button type="button" class="skills-wheel-btn" data-skill-index="${idx}" aria-current="${idx === 0 ? 'true' : 'false'}">
-                      <span class="skills-wheel-text">${skill.name}</span>
+                      <span class="skills-wheel-text">${formatTechLabel(skill.name)}</span>
                     </button>
                   </li>
                 `).join('')}
@@ -624,14 +640,14 @@ function initSkillsWheel() {
       const y = radius * Math.sin(angle);
       const rotDeg = (angle * 180 / Math.PI) * 0.42;
       const dist = Math.abs(delta);
+      const isActive = i === activeIdx;
       const scale = Math.max(0.7, 1 - dist * 0.085);
-      const opacity = dist > 3.5 ? 0 : Math.max(0.14, 1 - dist * 0.27);
+      const opacity = isActive ? 1 : (dist > 3.5 ? 0 : Math.max(0.28, 0.88 - dist * 0.22));
 
       item.style.transform = `translate3d(${x.toFixed(1)}px, calc(-50% + ${y.toFixed(1)}px), 0) rotate(${rotDeg.toFixed(2)}deg) scale(${scale.toFixed(3)})`;
       item.style.opacity = opacity.toFixed(3);
       item.style.pointerEvents = opacity < 0.08 ? 'none' : 'auto';
 
-      const isActive = i === activeIdx;
       item.classList.toggle('is-active', isActive);
       const btn = item.querySelector('.skills-wheel-btn');
       if (btn) btn.setAttribute('aria-current', String(isActive));
