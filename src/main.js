@@ -2,6 +2,38 @@ import './style.css';
 import aboutVisualSvg from './assets/about-visual.svg';
 import loomisScreenshot from './assets/loomis-screenshot.png';
 
+/* Centralized Official Brand Colors for Tech Stack */
+const TECH_BRAND_COLORS = {
+  "C++": "#00599C",
+  "JavaScript": "#F7DF1E",
+  "TypeScript": "#3178C6",
+  "Python": "#3776AB",
+  "HTML": "#E34F26",
+  "CSS": "#1572B6",
+  "React": "#61DAFB",
+  "Node.js": "#339933",
+  "Express.js": "#FFFFFF",
+  "MongoDB": "#47A248",
+  "MySQL": "#4479A1",
+  "Git": "#F05032",
+  "GitHub": "#FFFFFF",
+  "VS Code": "#007ACC"
+};
+
+function hexToRgb(hex) {
+  const clean = hex.replace('#', '');
+  const value = parseInt(clean, 16);
+  const r = (value >> 16) & 255;
+  const g = (value >> 8) & 255;
+  const b = value & 255;
+  return `${r}, ${g}, ${b}`;
+}
+
+function getTechStyleAttr(name) {
+  const color = TECH_BRAND_COLORS[name] || '#FFFFFF';
+  return `--tech-color: ${color}; --tech-rgb: ${hexToRgb(color)};`;
+}
+
 /* Data Store */
 const PORTFOLIO_DATA = {
   personal: {
@@ -179,7 +211,11 @@ function renderAbout() {
 /* Render Skills Section — Scroll-Controlled Rotating Typography Wheel */
 function renderSkills() {
   const flatSkills = PORTFOLIO_DATA.skillGroups.flatMap(group =>
-    group.items.map(item => ({ name: item.name, category: group.category }))
+    group.items.map(item => ({
+      name: item.name,
+      category: group.category,
+      color: TECH_BRAND_COLORS[item.name] || '#FFFFFF'
+    }))
   );
 
   return `
@@ -191,7 +227,7 @@ function renderSkills() {
 
               <h2 class="section-title">Tech Stack</h2>
               <div class="skills-wheel-meta">
-                <span class="skills-wheel-counter" id="skills-wheel-counter">01 / 0${flatSkills.length}</span>
+                <span class="skills-wheel-counter" id="skills-wheel-counter">01 / ${String(flatSkills.length).padStart(2, '0')}</span>
                 <span class="skills-wheel-category" id="skills-wheel-category">${flatSkills[0].category}</span>
               </div>
               <p class="skills-wheel-hint">Scroll to rotate through technologies</p>
@@ -202,7 +238,7 @@ function renderSkills() {
                     <div class="skills-wheel-group-items">
                       ${group.items.map(item => {
                         const globalIdx = flatSkills.findIndex(s => s.name === item.name);
-                        return `<button type="button" class="skills-index-btn${globalIdx === 0 ? ' is-active' : ''}" data-skill-index="${globalIdx}">${item.name}</button>`;
+                        return `<button type="button" class="skills-index-btn${globalIdx === 0 ? ' is-active' : ''}" data-skill-index="${globalIdx}" style="${getTechStyleAttr(item.name)}">${item.name}</button>`;
                       }).join('')}
                     </div>
                   </div>
@@ -216,7 +252,7 @@ function renderSkills() {
               </svg>
               <ul class="skills-wheel-list" id="skills-wheel-list">
                 ${flatSkills.map((skill, idx) => `
-                  <li class="skills-wheel-item${idx === 0 ? ' is-active' : ''}" data-skill-index="${idx}" data-category="${skill.category}">
+                  <li class="skills-wheel-item${idx === 0 ? ' is-active' : ''}" data-skill-index="${idx}" data-category="${skill.category}" style="${getTechStyleAttr(skill.name)}">
                     <button type="button" class="skills-wheel-btn" data-skill-index="${idx}" aria-current="${idx === 0 ? 'true' : 'false'}">
                       <span class="skills-wheel-text">${skill.name}</span>
                     </button>
