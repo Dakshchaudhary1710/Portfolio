@@ -132,7 +132,11 @@ button, input, textarea {
 }
 
 .about-section-header {
-  margin-bottom: 2.5rem;
+  margin-bottom: 0;
+}
+
+.about-left .section-title {
+  margin-bottom: 0;
 }
 
 /* Eyebrow — monospace accent label above section heading */
@@ -560,7 +564,7 @@ button, input, textarea {
 
 /* ── 9. ABOUT SECTION ────────────────────────────────────────────────── */
 .about-section {
-  padding: 6.5rem 0;
+  padding: calc(6.5rem - 25px) 0;
   background-color: var(--bg-secondary);
   border-top: 1px solid var(--color-border-light);
   border-bottom: 1px solid var(--color-border-light);
@@ -604,6 +608,7 @@ button, input, textarea {
   border: 1px solid var(--color-border);
   box-shadow: var(--shadow-md);
   transition: var(--transition-slow);
+  margin-bottom: 50px;
 }
 
 .about-right img:hover {

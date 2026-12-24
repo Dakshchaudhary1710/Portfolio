@@ -204,16 +204,14 @@ function renderAbout() {
   return `
     <section id="about" class="about-section reveal">
       <div class="container">
-        <div class="section-header about-section-header">
-
-          <h2 class="section-title">About Me</h2>
-        </div>
         <div class="about-grid">
           <div class="about-left">
+            <div class="section-header about-section-header">
+              <h2 class="section-title">About Me</h2>
+            </div>
             <p class="about-text">
               I build software to understand how it works — from the interface down to the data layer. My focus is full-stack development and data structures &amp; algorithms, with C++ as my primary language for problem-solving. I work on projects that connect frontend, backend, and databases, and I explore where AI fits in without overreaching. I learn by building, not by collecting technologies.
             </p>
-
           </div>
           <div class="about-right">
             <img src="${aboutPortrait}" alt="Portrait of Daksh Chaudhary" loading="lazy" />
