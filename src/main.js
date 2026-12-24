@@ -210,7 +210,9 @@ function renderAbout() {
               <h2 class="section-title">About Me</h2>
             </div>
             <p class="about-text">
-              I build software to understand how it works — from the interface down to the data layer. My focus is full-stack development and data structures &amp; algorithms, with C++ as my primary language for problem-solving. I work on projects that connect frontend, backend, and databases, and I explore where AI fits in without overreaching. I learn by building, not by collecting technologies.
+
+
+I'm a developer who enjoys turning ideas into working software. I build end-to-end applications using JavaScript, React, Node.js, and databases, while sharpening my problem-solving skills through data structures & algorithms. I value clean code, strong fundamentals, and building things that work.
             </p>
           </div>
           <div class="about-right">

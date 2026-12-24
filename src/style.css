@@ -564,7 +564,7 @@ button, input, textarea {
 
 /* ── 9. ABOUT SECTION ────────────────────────────────────────────────── */
 .about-section {
-  padding: calc(6.5rem - 25px) 0;
+  padding: calc(6.5rem - 42.5px) 0;
   background-color: var(--bg-secondary);
   border-top: 1px solid var(--color-border-light);
   border-bottom: 1px solid var(--color-border-light);
