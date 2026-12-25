@@ -57,7 +57,7 @@ const PORTFOLIO_DATA = {
     role: "Full Stack Developer",
     university: "Manipal University Jaipur",
     intro: "I am a B.Tech Computer Science & Engineering undergraduate at Manipal University Jaipur. I build practical software applications and explore full-stack development, artificial intelligence, and algorithms.",
-    email: "chaudharydaksh1710@gmail.com",
+    email: "chaudharydaksh1806@gmail.com",
     location: "Jaipur, India",
     github: "https://github.com",
     linkedin: "https://linkedin.com"
