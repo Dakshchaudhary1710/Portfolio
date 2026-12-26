@@ -212,7 +212,8 @@ function renderAbout() {
             <p class="about-text">
 
 
-I'm a Full Stack Developer who enjoys turning ideas into working software. I build end-to-end applications using JavaScript, React, Node.js, and databases, while sharpening my problem-solving skills through data structures & algorithms. I value clean code, strong fundamentals, and building things that work.
+I'm a Full Stack Developer who enjoys turning ideas into working software. 
+  I build end-to-end applications using JavaScript, React, Node.js, and databases, while sharpening my problem-solving skills through data structures & algorithms. I value clean code, strong fundamentals, and building things that work.
             </p>
           </div>
           <div class="about-right">
